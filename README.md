@@ -1,2 +1,2 @@
-# rizz
+# rizz.com
 rizzgabutdoang
